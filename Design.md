@@ -17,7 +17,18 @@ Super Soukoban follows the story of a young warehouse worker,Soukoban, trying to
 ![](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/Screenshot%202021-03-02%20182202.png)
 
 ## Analysis of each level
+
+We will be focusing on the first five levels of this game, which will be explained below
+
 * ### Level 1
+Level one starts off very easy, it could be considred the easiest in the game since it hasn't got many boxes and the maze is pretty simple.  
+
+![](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/lvl1.png)  
+
+# items
+
+
+
 * ### Level 2
 * ### Level 3
 * ### Level 4
