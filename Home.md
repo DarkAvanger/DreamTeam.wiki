@@ -35,7 +35,9 @@ Management.
 
 Github:
 
-![Meet the team!](file:///C:/Users/sofia/Pictures/dream%20team.png)
+## Meet the team!
+
+![](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/dream%20team.png)
 
 ## Index
 
