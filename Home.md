@@ -26,7 +26,7 @@ Angel Consola’s Github account and responsibility:
 Hang Xue's Github account and responsibility:
 
 * Code.
-* Github:
+* [Patronum129](https://github.com/Patronum129)
 
 Marta LLurba's Github account and responsibility:
 
