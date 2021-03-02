@@ -1,7 +1,57 @@
-Testing*
-Game title and a short description with a screenshot.
+# **DreamTeam Studios Project 1: Super Soukoban**
 
-SUPER SOUKOBAN
+**SUPER SOUKOBAN**
+
+Super Soukoban is a puzzle game developed by Thinking Rabbit and published by Pack-In-Video, which was released only in Japan in 1993.
+
+The objective of the game is to push crates or boxes around a maze and put them in their designated storage area, marked by a purple dot, using logic since there is a maximum amount of steps per level that the players can take. The goal of all these tasks is to save up enough money to buy a new fancy car and impress the girl he likes, who unfortunately goes off with a guy in a nicer car.
+
+![Super Soukoban title](file:///C:/Users/sofia/Pictures/soupersoukoban%20(2).jpg)
+![](file:///C:/Users/sofia/Pictures/Screenshot%202021-03-02%20040205.png)
+
+### DreamTeam Members
+
+Sofia Liles’ Github account and responsibility:
+
+Design/QA.
+
+Github: Sofialiles55
+
+Angel Consola’s Github account and responsibility:
+
+Art.
+
+Github: DarkAvenger
+
+Hang Xue's Github account and responsibility:
+
+Code.
+
+Github:
+
+Marta LLurba's Github account and responsibility:
+
+Management.
+
+Github:
+
+![Meet the team!](file:///C:/Users/sofia/Pictures/dream%20team.png)
+
+## Index
+
+-General analysis.
+
+-Design
+
+-UI
+
+-Audio
+
+-Art
+
+-External Links
+
+
 
 
 
