@@ -16,7 +16,7 @@ The objective of the game is to push crates or boxes around a maze and put them 
 Sofia Liles’ Github account and responsibility:
 
 Design/QA.
-Github: Sofialiles55
+[Github:](https://github.com/Sofialiles55)
 
 Angel Consola’s Github account and responsibility:
 Art.
