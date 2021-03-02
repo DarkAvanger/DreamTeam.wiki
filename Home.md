@@ -18,10 +18,10 @@ Sofia Liles’ Github account and responsibility:
 Design/QA.  
 [Sofialiles55](https://github.com/Sofialiles55)
 
-Angel Consola’s Github account and responsibility:
-Art.
+Angel Consola’s Github account and responsibility:  
 
-Github: DarkAvenger
+Art.  
+[DarkAvenger](https://github.com/DarkAvanger)
 
 Hang Xue's Github account and responsibility:
 Code.
