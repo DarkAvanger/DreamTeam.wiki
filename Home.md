@@ -43,13 +43,13 @@ Github:
 
 * [Design](https://github.com/DarkAvanger/DreamTeam/wiki/Design)
 
-* [UI](https://github.com/DarkAvanger/DreamTeam/wiki/4.-UI)
+* [UI](https://github.com/DarkAvanger/DreamTeam/wiki/UI)
 
 * [Audio](https://github.com/DarkAvanger/DreamTeam/wiki/Audio)
 
-* [Art](https://github.com/DarkAvanger/DreamTeam/wiki/6.-Art)
+* [Art](https://github.com/DarkAvanger/DreamTeam/wiki/Art)
 
-* [External Links](https://github.com/DarkAvanger/DreamTeam/wiki/7.-External-links)
+* [External Links](https://github.com/DarkAvanger/DreamTeam/wiki/External-links)
 
 
 
