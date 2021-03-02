@@ -1,4 +1,4 @@
-1. [Home]
+1. [Home](https://github.com/DarkAvanger/DreamTeam/wiki)
 2. [General analysis](https://github.com/DarkAvanger/DreamTeam/wiki/General-Analysis)
 3. [Design](https://github.com/DarkAvanger/DreamTeam/wiki/Design)
 4. [UI](https://github.com/DarkAvanger/DreamTeam/wiki/4.-UI)
