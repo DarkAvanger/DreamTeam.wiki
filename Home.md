@@ -39,7 +39,7 @@ Github:
 
 ## Index
 
-* General analysis
+* [General analysis](https://github.com/DarkAvanger/DreamTeam/wiki/General-Analysis)
 
 * [Design](https://github.com/DarkAvanger/DreamTeam/wiki/Design)
 
