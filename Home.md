@@ -15,23 +15,23 @@ The objective of the game is to push crates or boxes around a maze and put them 
 
 Sofia Liles’ Github account and responsibility:
 
-Design/QA.  
-[Sofialiles55](https://github.com/Sofialiles55)
+* Design/QA.  
+* [Sofialiles55](https://github.com/Sofialiles55)
 
 Angel Consola’s Github account and responsibility:  
 
-Art.  
-[DarkAvenger](https://github.com/DarkAvanger)
+* Art.  
+* [DarkAvenger](https://github.com/DarkAvanger)
 
 Hang Xue's Github account and responsibility:
-Code.
 
-Github:
+* Code.
+* Github:
 
 Marta LLurba's Github account and responsibility:
 
-Management.
-Github:
+* Management.
+* Github:
 
 ## Meet the team!
 
