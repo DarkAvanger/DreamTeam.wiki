@@ -39,15 +39,15 @@ Github:
 
 ## Index
 
--General analysis.
+* General analysis
 
--Design
+* [Design](https://github.com/DarkAvanger/DreamTeam/wiki/Design)
 
--UI
+* UI
 
--Audio
+* Audio
 
--Art
+* Art
 
 -External Links
 
