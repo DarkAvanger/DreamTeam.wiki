@@ -37,6 +37,9 @@ In the game,if you press 'V',it will appear a selection bar,if player press the 
 
 ![9](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%209.png)
 ## Level/Game Completed
-If play pass the game successfully，it will appear a selection bar which asks you to decide if play the next level or replay.And it will both appear the dialog box that the boss tells:good work!
+If player pass the game successfully，it will appear a selection bar which asks you to decide if play the next level or replay.And it will both appear the dialog box that the boss tells:good work!
 
 ![10](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%2010.png)
+
+If player fail to pass the game,it will appear a dialog box that the boss blames you angrily.The game will restart automatically.
+![11](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%2011.png)
