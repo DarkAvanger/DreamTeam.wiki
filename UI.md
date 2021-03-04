@@ -9,3 +9,5 @@ Hang
    *  Level/Game Completed
 # Game Workflow
 ## Start & Main Menu
+When the player enters the game, the first screen it can see is the PACK-IN-VIDEO logo 
+
