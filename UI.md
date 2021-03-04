@@ -7,7 +7,7 @@
    *  [Back to the Main Menu](https://github.com/DarkAvanger/DreamTeam/wiki/UI#back-to-the-main-menu)
    *  [Level/Game Completed](https://github.com/DarkAvanger/DreamTeam/wiki/UI#levelgame-completed)
 * [HUD Analysis](https://github.com/DarkAvanger/DreamTeam/wiki/UI#hud-analysis)
-* UI Navigation Map
+* [UI Navigation Map](https://github.com/DarkAvanger/DreamTeam/wiki/UI#ui-navigation-map)
 # Game Workflow
 ## Start & Main Menu
 When the player enters the game, the first screen it can see is the PACK-IN-VIDEO logo which consists of a font and an illustration.It will stay on the screen for 6 seconds, then it will disappear with a transition effect, and jump to another screen.
