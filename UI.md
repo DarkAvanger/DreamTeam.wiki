@@ -6,6 +6,8 @@
    *  [In Game Screens](https://github.com/DarkAvanger/DreamTeam/wiki/UI#in-game-screens)
    *  [Back to the Main Menu](https://github.com/DarkAvanger/DreamTeam/wiki/UI#back-to-the-main-menu)
    *  [Level/Game Completed](https://github.com/DarkAvanger/DreamTeam/wiki/UI#levelgame-completed)
+* HUD Analysis
+* UI Navigation Map
 # Game Workflow
 ## Start & Main Menu
 When the player enters the game, the first screen it can see is the PACK-IN-VIDEO logo which consists of a font and an illustration.It will stay on the screen for 6 seconds, then it will disappear with a transition effect, and jump to another screen.
@@ -43,3 +45,4 @@ If player pass the game successfully，it will appear a selection bar which asks
 
 If player fail to pass the game,it will appear a dialog box that the boss blames you angrily.The game will restart automatically.
 ![11](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%2011.png)
+## HUD Analysis
