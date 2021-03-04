@@ -16,3 +16,5 @@
 | stage fail |[Failure](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_audio/Music_mp3/08%20Failure.mp3) | ![8](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%2011.png) |
 | unknown | [Staff Roll](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_audio/Music_mp3/09%20Staff%20Roll.mp3) | Unknown |
 | unknown | [Unused Song](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_audio/Music_mp3/10%20Unused%20Song.mp3) | Unknown |
+## general music folder
+click to see all the music files of this game.
