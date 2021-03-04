@@ -33,3 +33,7 @@ After choosing the difficuty and level,the game starts.
 
 ![8](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%208.png)
 ## Back to the Main Menu
+In the game,if you press 'V',it will appear a selection bar,if player press the first option the game will restart.If player press the second option the screen will return to the level selection page.If player press the third option the screen will return to the start menu.If player press the fourth option this selection bar will be exited and continue the game. 
+
+![9](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%209.png)
+## Level/Game Completed
