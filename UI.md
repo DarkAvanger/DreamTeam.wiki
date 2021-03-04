@@ -3,7 +3,7 @@
 * [Game workflow](https://github.com/DarkAvanger/DreamTeam/wiki/UI#game-workflow)
 
    *  [Start & Main Menu](https://github.com/DarkAvanger/DreamTeam/wiki/UI#start--main-menu)
-   *  In Game Screens
+   *  [In Game Screens](https://github.com/DarkAvanger/DreamTeam/wiki/Game-Workflow)
    *  Back to the Main Menu
    *  Level/Game Completed
 # Game Workflow
