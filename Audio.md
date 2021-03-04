@@ -8,4 +8,4 @@
 | Title | [Title Screen](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_audio/Music_mp3/02%20Title%20Screen.mp3) | ![2](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%203.png) |
 | level select | [Stage Select & Vs. Mode](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_audio/Music_mp3/03%20Stage%20Select%20%26%20Vs.%20Mode.mp3) | ![3](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%206.png) |
 | stage 1-33 | [Physical Labor](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_audio/Music_mp3/04%20Physical%20Labor.mp3) | ![4](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%208.png) |
-| stage 34-50 | | ![5](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/audio%201.png) |
+| stage 34-50 | [Hard Labor](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_audio/Music_mp3/05%20Hard%20Labor.mp3) | ![5](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/audio%201.png) |
