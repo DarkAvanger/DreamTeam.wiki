@@ -3,6 +3,8 @@
 
   * [general music folder](https://github.com/DarkAvanger/DreamTeam/wiki/Audio#general-music-folder)
 * [SFX:sound effects](https://github.com/DarkAvanger/DreamTeam/wiki/Audio#sound-effects)
+  * general sound effects folder
+  * sound effects list
 # Game music
 | Level | Music | Image of when it starts |
 | --- | --- | --- |
@@ -19,3 +21,5 @@
 ## general music folder
 click [here](https://github.com/DarkAvanger/DreamTeam/tree/main/Wiki_audio) to see all the music files of this game.
 # SFX:sound effects
+## general sound effects folder
+## sound effects list
