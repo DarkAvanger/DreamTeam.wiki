@@ -1,7 +1,7 @@
 Hang
 # Page Content
 
-* [Game workflow](https://github.com/DarkAvanger/DreamTeam/wiki/Game-Workflow)
+* [Game workflow](https://github.com/DarkAvanger/DreamTeam/wiki/UI#game-workflow)
 
    *  Start & Main Menu
    *  In Game Screens
