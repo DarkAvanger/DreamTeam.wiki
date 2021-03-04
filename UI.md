@@ -23,7 +23,7 @@ In the main menu,if you choose the second option,the game will turn to the doubl
 
 If you choose the third option,the game will turn to the custom mode.You can build all the things in this mode,like the box,the target place,the wall...you can create a new map by yourself and play it. 
 
-![6](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%206.png)
+![7](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%207.png)
 
 ## In Game Screens
 If you choose the first option in the main menu,you will start to play the main game.At first,you should choose a level in this level-selection interface.It have a whole light blue background,in the upper selection board, the player can choose the difficulty mode of the level, and the player can choose any difficulty to play. The black font looks very clear in the light background, the font of the option pointed to by the pointer is red.After you have selected the difficulty, you can choose the level. Each difficulty mode has 50 levels. From the first level to the last, the difficulty is getting higher and higher. The pointer will always point to the level you are selecting, the background is yellow and font is black.There is a cloud-shaped dialog box on the right, which will give you some operation instructions.
