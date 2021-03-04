@@ -10,3 +10,4 @@
 | stage 1-33 | [Physical Labor](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_audio/Music_mp3/04%20Physical%20Labor.mp3) | ![4](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%208.png) |
 | stage 34-50 | [Hard Labor](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_audio/Music_mp3/05%20Hard%20Labor.mp3) | ![5](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/audio%201.png) |
 | Custom mode | [Stage Editor](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_audio/Music_mp3/06%20Stage%20Editor.mp3) | ![6](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%207.png) |
+| stage complete |
