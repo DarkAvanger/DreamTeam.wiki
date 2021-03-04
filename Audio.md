@@ -22,4 +22,5 @@
 click [here](https://github.com/DarkAvanger/DreamTeam/tree/main/Wiki_audio) to see all the music files of this game.
 # SFX:sound effects
 ## general sound effects folder
+click [here](https://github.com/DarkAvanger/DreamTeam/tree/main/Wiki_audio/Effects_mp3) to see all the effects files.
 ## sound effects list
