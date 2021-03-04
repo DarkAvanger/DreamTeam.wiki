@@ -9,5 +9,7 @@ Hang
    *  Level/Game Completed
 # Game Workflow
 ## Start & Main Menu
-When the player enters the game, the first screen it can see is the PACK-IN-VIDEO logo 
+When the player enters the game, the first screen it can see is the PACK-IN-VIDEO logo which consists of a font and an illustration.It will stay on the screen for 6 seconds, then it will disappear with a transition effect, and jump to another screen.
+![UI1](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%201.png) 
+
 
