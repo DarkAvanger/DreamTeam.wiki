@@ -19,6 +19,8 @@ In the main menu,the sprites will appear with a transition effect,u can see the 
 ![3](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%203.png)
 
 In the main menu,if you choose the second option,the game will turn to the double-player mode.In this screen u can see 10 characters, two animated fingers and two controllers.After choosing the character,players can play this new mode.
-![4](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%204.png)
+![4](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%204.png)![5](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%205.png)
+
+If you choose the third option,the game will turn to the custom mode.You can build all the things in this mode,like the box,the target place,the wall...you can create a new map by yourself and play it. 
 
 
