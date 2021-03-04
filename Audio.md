@@ -21,8 +21,6 @@
 ## general music folder
 click [here](https://github.com/DarkAvanger/DreamTeam/tree/main/Wiki_audio) to see all the music files of this game.
 # SFX:sound effects
-## general sound effects folder
-click [here](https://github.com/DarkAvanger/DreamTeam/tree/main/Wiki_audio/Effects_mp3) to see all the effects files.
 ## sound effects list
 | level | music | effect plays from | to |
 | --- | --- | --- | --- | 
@@ -34,3 +32,5 @@ click [here](https://github.com/DarkAvanger/DreamTeam/tree/main/Wiki_audio/Effec
 | call option in game | [option](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_audio/Effects_mp3/call%20option%20in%20game.mp3) | ![8](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%208.png) | ![7](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%209.png) |
 | return to level selection| [press](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_audio/Effects_mp3/press%20in%20start%20option.mp3) | ![7](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%209.png) | ![6](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/audio6.png) |
 | restart the game | [press](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_audio/Effects_mp3/press%20in%20start%20option.mp3) | ![9](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/audio%209.png) | ![8](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%208.png) |
+## general sound effects folder
+click [here](https://github.com/DarkAvanger/DreamTeam/tree/main/Wiki_audio/Effects_mp3) to see all the effects files.
