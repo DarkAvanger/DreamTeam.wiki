@@ -52,3 +52,6 @@ Limit:The maximum number of steps the player can walk.
 This HUD gives the player information clearly and concisely, and does not affect the player's operation.
 ![12](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%2012.jpg)
 ## UI Navigation Map
+Finally, you can see the screen flow (or navigation map) in the next image. Also, you can see the pdf [here](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%20map.png)
+
+![13](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%20map.png)
