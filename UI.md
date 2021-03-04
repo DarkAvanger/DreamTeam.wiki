@@ -6,7 +6,7 @@
    *  [In Game Screens](https://github.com/DarkAvanger/DreamTeam/wiki/UI#in-game-screens)
    *  [Back to the Main Menu](https://github.com/DarkAvanger/DreamTeam/wiki/UI#back-to-the-main-menu)
    *  [Level/Game Completed](https://github.com/DarkAvanger/DreamTeam/wiki/UI#levelgame-completed)
-* HUD Analysis
+* [HUD Analysis](https://github.com/DarkAvanger/DreamTeam/wiki/UI#hud-analysis)
 * UI Navigation Map
 # Game Workflow
 ## Start & Main Menu
