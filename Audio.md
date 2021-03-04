@@ -2,7 +2,7 @@
 * [Game music](https://github.com/DarkAvanger/DreamTeam/wiki/Audio#game-music)
 
   * [general music folder](https://github.com/DarkAvanger/DreamTeam/wiki/Audio#general-music-folder)
-* sound effects
+* [sound effects](https://github.com/DarkAvanger/DreamTeam/wiki/Audio#sound-effects)
 # Game music
 | Level | Music | Image of when it starts |
 | --- | --- | --- |
