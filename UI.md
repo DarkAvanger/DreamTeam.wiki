@@ -8,3 +8,4 @@ Hang
    *  Back to the Main Menu
    *  Level/Game Completed
 # Game Workflow
+## Start & Main Menu
