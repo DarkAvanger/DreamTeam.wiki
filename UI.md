@@ -15,5 +15,9 @@ When the player enters the game, the first screen it can see is the PACK-IN-VIDE
 At this time, the screen starts to play an intro video, the video starts with a woman wearing a red dress, in order to tell the player the background story of the game.After the video ends, the screen jumps to the main menu.
 ![2](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%202.png)
 
+In the main menu,the sprites will appear with a transition effect,u can see the logo of this game, the game options, the year the game was released and the name of the publisher and producer.It has a gradient background from pink to purple, and red is used in some text fonts, so the interface uses pink as the main color.In the game’s logo, both English and Japanese are used, the text "super" uses an elegant font and bright yellow stroke.And it replaces the lower part of the last word with a blue box sprite.In the light-colored selection panel, the black text appears very clear and the fonts are consistent.Tohe pointer is an animated finger that looks funny.Every element matches each other and overall is very good.
+
+![3](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%203.png)
+
 
 
