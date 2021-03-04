@@ -46,3 +46,9 @@ If player pass the game successfully，it will appear a selection bar which asks
 If player fail to pass the game,it will appear a dialog box that the boss blames you angrily.The game will restart automatically.
 ![11](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%2011.png)
 ## HUD Analysis
+stage:the level which the player plays.
+step:The number of steps the player has walked.
+Limit:The maximum number of steps the player can walk.
+This HUD gives the player information clearly and concisely, and does not affect the player's operation.
+![12](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%2012.jpg)
+## UI Navigation Map
