@@ -1,4 +1,3 @@
-Hang
 # Page Content
 
 * [Game workflow](https://github.com/DarkAvanger/DreamTeam/wiki/UI#game-workflow)
