@@ -4,4 +4,4 @@
 # Game music
 | Level | Music | Image of when it starts |
 | --- | --- |
-| Intro video |
+| Intro video | [Opening](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_audio/Music_mp3/01%20Opening.mp3) | 
