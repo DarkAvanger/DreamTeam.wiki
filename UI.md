@@ -25,4 +25,6 @@ If you choose the third option,the game will turn to the custom mode.You can bui
 
 ![6](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%206.png)
 
+## In Game Screens
+
 
