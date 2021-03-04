@@ -12,3 +12,4 @@
 | Custom mode | [Stage Editor](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_audio/Music_mp3/06%20Stage%20Editor.mp3) | ![6](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%207.png) |
 | stage complete | [Stage Complete](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_audio/Music_mp3/07%20Stage%20Complete.mp3) | ![7](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%2010.png) |
 | stage fail |[Failure](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_audio/Music_mp3/08%20Failure.mp3) | ![8](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%2011.png) |
+| unknown | 
