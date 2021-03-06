@@ -26,6 +26,54 @@ Eventually, the screen will fill with blocks and after a brief window to ensure 
 
 ## Technical Profile
 
+### CPU
+Ricoh 5A22 processor, based on 16-bit WDC W65C816 processor 49 50
+Clock speed: 1.79, 2.68 MHz, or 3.58 MHz (NTSC); 49 50 1.77 MHz, 2.66 MHz, or 3.55 MHz (PAL).
+Main RAM: 128 KB. 49 50
+
+Additional characteristics:
+DMA and HDMA.
+IRQ programmed.
+Parallel I / O processing.
+Hardware multiplication and division.
+
+![](https://upload.wikimedia.org/wikipedia/commons/0/06/5A22-02_01.jpg)
+
+
+### Sound
+Sound coprocessor: Sony SPC700 8-bit 49 50
+Clock speed: 1,024 MHz.
+File extension for emulation: .spc
+Boot Rom size: 64 bytes.
+Audio RAM: 512 Kb (64 KB) 49 50 (shared between the two chips).
+
+![](https://upload.wikimedia.org/wikipedia/commons/7/79/S-SMP_01.jpg)
+
+
+Digital Sound Processor: 16-bit S-DSP. 49 50
+Sound channels: 8.49 50
+Sound format: ADPCM, 49 50 uses waveform samples compressed by the BBR compression algorithm.
+Sound quality: 32 kHz 16-bit49 50 in stereo.
+Memory Cycle Time: 279 ns.
+Sound Effects: Voice Panning, Acoustic Envelope, Echo, Noise Generation, and Pitch Modulation.
+Code pulse modulator: 16 bits.
+
+![](https://upload.wikimedia.org/wikipedia/commons/6/66/S-DSP_A_01.jpg)
+
+
+### Video
+S-PPU1 and S-PPU2 circuits, 16-bit image processing units.
+Palette: 32 768 Colors 49 50
+Colors on the screen: 256. Depending on the graphic mode: example, 241 in mode 1 or 256 in mode 7, not counting sub-blending.
+Resolution: 256x224 to 512x448.49 50 Most games use 256x224 pixels; there were programming tricks to get 512x448, but in more limited conditions than 256x22449 50 mode, so it was used very rarely.
+Maximum sprites on screen: 128 (32 per line) .49 50
+Maximum number of sprite pixels in a scanline: 256.49 50 The imager has a software bug which will get rid of the closest sprites instead of the furthest ones if a scanline exceeds the limit.
+Most common display modes: Mode 1 pixel by pixel text (16 colors per tile; 3 scrolling layers) affine mapped text, mode 7 (256 colors per tile; one rotation / scaling layer).
+Video RAM: 64 KB 49 50
+
+![](https://upload.wikimedia.org/wikipedia/commons/9/91/5C77-01_01.jpg)
+
+
 
 
 ## History of the game
