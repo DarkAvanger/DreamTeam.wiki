@@ -3,6 +3,7 @@ Super Sokoban is a puzzle video game genre in which the player pushes crates or 
 
 ## Similar Games
 - Little Magic
+![](https://giantbomb1.cbsistatic.com/uploads/original/0/7465/1743806-571015_9130_front.jpg)
 
 - Keeper
 
