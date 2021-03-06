@@ -27,6 +27,7 @@ Eventually, the screen will fill with blocks and after a brief window to ensure 
 ## Technical Profile
 
 
+
 ## History of the game
 The game was created in 1981 by Hiroyuki Imabayashi
 The first commercial game was published in December 1982 by Thinking Rabbit, a software house based in Takarazuka, Japan. In 1988 Sokoban was published in the US by Spectrum HoloByte for the Commodore 64, IBM-PC and Apple II series as Soko-Ban. 
