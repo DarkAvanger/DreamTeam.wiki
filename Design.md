@@ -40,13 +40,15 @@ Level one is slightly more complicated but the difficulty is more or less the sa
 Again, the only items in this level is the box, as there are still only three the difficulty stays about the same as in level one.
 
 * ## Level 3
-Level three gets harder since more boxes are introduced, making the total 5. You can also not that it's the first level where a box already starts on a pink dot therefor it starts as a different color.
+Level three gets harder since more boxes are introduced, making the total 5. You can also not that it's the first level where a box already starts on a pink dot therefore it starts as a different color.
 
 ![Level 3](http://rvgfanatic.com/wordpress/wp-content/uploads/2016/09/Souko3.png)  
 
 ###  items  
 
-Surprise, it's still just the box.
+There are two different types of box in this level, the normal colored one and the box that's already placed on a dot.
+
+![](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_images/boxcolored.png)![](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_images/box.png)
 
 * ## Level 4
 The box count goes down to four, but the maze gets slightly more complicated increasing difficulty by a little bit.
