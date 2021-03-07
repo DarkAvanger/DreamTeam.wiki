@@ -75,3 +75,4 @@ You also have to look out for the limited amount of steps (different for each le
 
 ## Controls
 
+The game was made for the SNES (Super Nintendo Entertainment System)
