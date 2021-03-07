@@ -12,7 +12,7 @@ The objective of the game is to push crates or boxes around a maze and put them 
 ![1](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_images/s-l225.jpg)
 
 ![](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/Screenshot%202021-03-02%20040205.png)
-### DreamTeam Members
+## DreamTeam Members
 
 Sofia Liles’ Github account and responsibility:
 
