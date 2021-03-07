@@ -86,3 +86,4 @@ The C key is to go back.
 The V is select and also works as a pause button in game.
 R is to rewind
 G is to start the game from the intro only if you are not in game.
+And the arrow keys are used to move Soukoban around
