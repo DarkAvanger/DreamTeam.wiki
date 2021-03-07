@@ -9,6 +9,7 @@ Super Soukoban is a puzzle game developed by Thinking Rabbit and published by Pa
 
 The objective of the game is to push crates or boxes around a maze and put them in their designated storage area, marked by a purple dot, using logic since there is a maximum amount of steps per level that the players can take. The goal of all these tasks is to save up enough money to buy a new fancy car and impress the girl he likes, who unfortunately goes off with a guy in a nicer car.
 
+![1](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_images/s-l225.jpg)
 
 ![](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/Screenshot%202021-03-02%20040205.png)
 
