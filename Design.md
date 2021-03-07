@@ -48,7 +48,8 @@ Level three gets harder since more boxes are introduced, making the total 5. You
 
 There are two different types of box in this level, the normal colored one and the box that's already placed on a dot.
 
-![](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_images/boxcolored.png)![](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_images/box.png)
+![](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_images/boxcolored.png)  
+![](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_images/normalboxsmall.png)
 
 * ## Level 4
 The box count goes down to four, but the maze gets slightly more complicated increasing difficulty by a little bit.
