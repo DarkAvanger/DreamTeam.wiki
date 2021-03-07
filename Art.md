@@ -65,25 +65,24 @@ Also the backgrounds are so simple that there are no effects such as contrast be
 
 ![Level1](http://rvgfanatic.com/wordpress/wp-content/uploads/2016/09/Souko.png)
 
-This is the first level of the game which can be used as a tutorial that makes you feel comfortable with all the controls and things you can do in this game such as different rules.
+This is the first level of the game which can be used as a tutorial that makes you feel comfortable with all the controls and things you can do in this game such as different rules. The art is quite simple and repetitive.
 
 ## Level 2
 
 ![Level2](http://rvgfanatic.com/wordpress/wp-content/uploads/2016/09/Souko2.png)
 
-Level 2 is a bit more trickier but still quite straight forward as it is easy to find the main spot to move the boxes. 
+Level 2 is a bit more trickier but still quite straight forward, the art remains the same as there are few changes in the scenario.  
 
 ## Level 3
 
 ![Level 3](http://rvgfanatic.com/wordpress/wp-content/uploads/2016/09/Souko3.png)
 
-In level 3 the first impresion you feel is that the stage is too easy but if you mistakenly move a box where it shouldn't belong it migh get a bit harder. Also this stage introduces the first dark box whihc means the box is in a good spot but you are still able to move it, so it might not belong there.
-
+In level 3 the art is again repetitive and simple we can't really describe it.
 ## Level 4
 
 ![Level 4](http://rvgfanatic.com/wordpress/wp-content/uploads/2016/09/Souko4.png)
 
-This stage starts to improve in difficulty as you might have to think for a bit which ones are the good moves, because you don't want to overstep too much and fail.
+And over again the difficulty increases but the art is always the same with little changes in the scenario.
 
 ## Level 5
  
@@ -95,4 +94,4 @@ Level 5 does not include any new improvement and has similar difficulty as level
 
 ![Level 188](http://rvgfanatic.com/wordpress/wp-content/uploads/2016/09/Souko38.png)
 
-The first levels look too easy, but as you improve in the game you can try harder levels such as this one with more boxes and a bigger map, and there are 122 harder levels than this left.
+The first levels look too easy, but as you improve in the game you can try harder levels such as this one with more boxes and a bigger map, and there are 122 harder levels than this left. Also we can't really talk about art, but at first sight we can cleary see that everything is smaller and the scenario is immense.
