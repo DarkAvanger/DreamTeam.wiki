@@ -19,9 +19,9 @@
 | unknown | [Staff Roll](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_audio/Music_mp3/09%20Staff%20Roll.mp3) | Unknown |
 | unknown | [Unused Song](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_audio/Music_mp3/10%20Unused%20Song.mp3) | Unknown |
 ## General music folder
-click [here](https://github.com/DarkAvanger/DreamTeam/tree/main/Wiki_audio) to see all the music files of this game.
+Click [here](https://github.com/DarkAvanger/DreamTeam/tree/main/Wiki_audio) to see all the music files of this game.
 # SFX:sound effects
-## sound effects list
+## Sound effects list
 | level | music | effect plays from | to |
 | --- | --- | --- | --- | 
 | Car engine | [car](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_audio/Effects_mp3/call%20option%20in%20game.mp3) | ![2](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/audio%202.png) | ![3](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/audio%203.png) |
@@ -33,4 +33,4 @@ click [here](https://github.com/DarkAvanger/DreamTeam/tree/main/Wiki_audio) to s
 | return to level selection| [press](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_audio/Effects_mp3/press%20in%20start%20option.mp3) | ![7](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%209.png) | ![6](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/audio6.png) |
 | restart the game | [press](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_audio/Effects_mp3/press%20in%20start%20option.mp3) | ![9](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/audio%209.png) | ![8](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/UI%208.png) |
 ## General sound effects folder
-click [here](https://github.com/DarkAvanger/DreamTeam/tree/main/Wiki_audio/Effects_mp3) to see all the effects files.
+Click [here](https://github.com/DarkAvanger/DreamTeam/tree/main/Wiki_audio/Effects_mp3) to see all the effects files.
