@@ -31,7 +31,7 @@ Hang Xue's Github account and responsibility:
 Marta LLurba's Github account and responsibility:
 
 * Management.
-* Github:
+* [Marta-24](https://github.com/Marta-24)
 
 ## Meet the team!
 
