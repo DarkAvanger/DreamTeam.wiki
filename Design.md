@@ -40,7 +40,7 @@ Level one is slightly more complicated but the difficulty is more or less the sa
 Again, the only items in this level is the box, as there are still only three the difficulty stays about the same as in level one.
 
 * ## Level 3
-Level three gets harder since more boxes are introduced, making the total 5.
+Level three gets harder since more boxes are introduced, making the total 5. You can also not that it's the first level where a box already starts on a pink dot therefor it starts as a different color.
 
 ![Level 3](http://rvgfanatic.com/wordpress/wp-content/uploads/2016/09/Souko3.png)  
 
