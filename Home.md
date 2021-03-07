@@ -2,7 +2,7 @@
 
 **SUPER SOUKOBAN**
 
-![title](https://github.com/DarkAvanger/DreamTeam/blob/main/Super%20Soukoban.jpg)
+![title](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_images/Super%20Soukoban.jpg)
 ![](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/soupersoukoban%20(2).jpg)
 
 Super Soukoban is a puzzle game developed by Thinking Rabbit and published by Pack-In-Video, which was released only in Japan in 1993.
