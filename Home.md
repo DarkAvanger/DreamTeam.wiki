@@ -2,6 +2,7 @@
 
 **SUPER SOUKOBAN**
 
+
 ![](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/soupersoukoban%20(2).jpg)
 
 Super Soukoban is a puzzle game developed by Thinking Rabbit and published by Pack-In-Video, which was released only in Japan in 1993.
@@ -34,8 +35,7 @@ Marta LLurba's Github account and responsibility:
 * [Marta-24](https://github.com/Marta-24)
 
 ## Meet the team!
-
-![](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/dream%20team.png)
+![](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/the%20team.png)
 
 ## Index
 
