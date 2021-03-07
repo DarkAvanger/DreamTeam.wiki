@@ -1,22 +1,22 @@
 # Page Content
 
-* **Mood Analysis and Concept**
-  * Cover
+* [Mood Analysis and Concept](https://github.com/DarkAvanger/DreamTeam/wiki/Art#mood-analysis-and-concept-art)
+  * [Cover](https://github.com/DarkAvanger/DreamTeam/wiki/Art#cover)
 
-* **Sprites**
-  * Introduction
-  * Character
-  * Backgrounds
-  * Scenario
-  * UI
+* [Sprites](https://github.com/DarkAvanger/DreamTeam/wiki/Art#sprites)
+  * [Introduction](https://github.com/DarkAvanger/DreamTeam/wiki/Art#introduction)
+  * [Character](https://github.com/DarkAvanger/DreamTeam/wiki/Art#character)
+  * [Backgrounds](https://github.com/DarkAvanger/DreamTeam/wiki/Art#backgrounds)
+  * [Scenario](https://github.com/DarkAvanger/DreamTeam/wiki/Art#scenario)
+  * [UI](https://github.com/DarkAvanger/DreamTeam/wiki/Art#ui)
 
-* **Level Art**
-  * Level 1
-  * Level 2
-  * Level 3
-  * Level 4
-  * Level 5
-  * Level 188
+* [Level Art](https://github.com/DarkAvanger/DreamTeam/wiki/Art#level-art)
+  * [Level 1](https://github.com/DarkAvanger/DreamTeam/wiki/Art#level-1)
+  * [Level 2](https://github.com/DarkAvanger/DreamTeam/wiki/Art#level-2)
+  * [Level 3](https://github.com/DarkAvanger/DreamTeam/wiki/Art#level-3)
+  * [Level 4](https://github.com/DarkAvanger/DreamTeam/wiki/Art#level-4)
+  * [Level 5](https://github.com/DarkAvanger/DreamTeam/wiki/Art#level-5)
+  * [Level 188](https://github.com/DarkAvanger/DreamTeam/wiki/Art#level-188)
 
 
 # Mood Analysis and Concept Art
