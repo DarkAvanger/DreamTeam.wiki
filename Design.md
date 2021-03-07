@@ -75,4 +75,14 @@ You also have to look out for the limited amount of steps (different for each le
 
 ## Controls
 
-The game was made for the SNES (Super Nintendo Entertainment System)
+The game was made for the SNES (Super Nintendo Entertainment System), the main buttons used are the 4 arrow buttons, used to move the character and in consequence, the boxes. 
+The start button is used to start the game.
+The select button is used to select options.
+
+![](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_images/snes-controller.png)
+
+Using a keyboard the controls are a quite different.
+The C key is to go back.
+The V is select and also works as a pause button in game.
+R is to rewind
+G is to start the game from the intro only if you are not in game.
