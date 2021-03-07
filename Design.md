@@ -68,6 +68,10 @@ Finally, the box.
 
 ## Gameplay
 
-To play the game is simple, the player has to push the box around the map with the arrow keys into their designated spots, signaled by pink dots, the player has to think carefully about where they push the boxes, since they can become trapped if pushed into a corner and can't be pulled out, resulting in a failed level since you can't finish it. You also have to look out for the limited amount of steps (different for each level) since if you pass the amount you fail.
+To play the game is simple, the player has to push the box around the map with the arrow keys into their designated spots, signaled by pink dots, the player has to think carefully about where they push the boxes, since they can become trapped if pushed into a corner and can't be pulled out, resulting in a failed level since you can't finish it.  Once you get all the boxes in their place you pass the stage.
+
+You also have to look out for the limited amount of steps (different for each level) since if you pass the amount you fail:
+    ![](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_images/limit.jpg)
 
 ## Controls
+
