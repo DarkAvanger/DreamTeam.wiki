@@ -1,6 +1,7 @@
 # **DreamTeam Studios Project 1: Super Soukoban**
+![Dream Team Logo](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_images/LOGO%20.png)  
 
-**SUPER SOUKOBAN**
+## **SUPER SOUKOBAN**
 
 ![title](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_images/Super%20Soukoban.jpg)
 ![](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/soupersoukoban%20(2).jpg)
