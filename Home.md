@@ -37,7 +37,7 @@ Marta Llurba's Github account and responsibility:
 
 ## Meet the team!
 
-![](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/the%20team%20.png)
+![](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_Resorce/wiki_images/the%20team%20.png)
 ## Index
 
 * [General analysis](https://github.com/DarkAvanger/DreamTeam/wiki/General-Analysis)
