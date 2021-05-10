@@ -4,13 +4,13 @@
 ## **SUPER SOUKOBAN**
 
 ![title](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_Resorce/Sprites/VideogameIntro/Title.png)
-![](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/soupersoukoban%20(2).jpg)
+![](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_Resorce/Wiki_Images/soupersoukoban%20(2).jpg)
 
 Super Soukoban is a puzzle game developed by Thinking Rabbit and published by Pack-In-Video, which was released only in Japan in 1993.
 
 The objective of the game is to push crates or boxes around a maze and put them in their designated storage area, marked by a pink dot, using logic since there is a maximum amount of steps per level that the players can take. The goal of all these tasks is to save up enough money to buy a new fancy car and impress the girl he likes, who unfortunately goes off with a guy in a nicer car.
 
-![1](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_images/s-l225.jpg)
+![1](https://github.com/DarkAvanger/DreamTeam/blob/main/Wiki_Resorce/Wiki_Images/s-l225.jpg)
 
 ![](https://github.com/DarkAvanger/DreamTeam/blob/main/wiki_images/Screenshot%202021-03-02%20040205.png)
 ## DreamTeam Members
@@ -30,7 +30,7 @@ Hang Xue's Github account and responsibility:
 * Code.
 * [Patronum129](https://github.com/Patronum129)
 
-Marta LLurba's Github account and responsibility:
+Marta Llurba's Github account and responsibility:
 
 * Management.
 * [Marta-24](https://github.com/Marta-24)
